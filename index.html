@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="Kamy" />
+    <meta name="description" content="help to save interesting URLs" />
+    <title>Bookmark Saver</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <main class="main-container">
+      <h1>Bookmark Saver</h1>
+      <form id="bookmark-form">
+        <input
+          type="text"
+          name="bookMarkName"
+          id="bookMarkName"
+          placeholder="Bookmark Name"
+          required
+        />
+        <br />
+        <input
+          type="text"
+          name="bookMarkURL"
+          id="bookMarkURL"
+          placeholder="Bookmark URL"
+          required
+        />
+        <br />
+        <button class="submit-btn" type="submit">Add Bookmark</button>
+      </form>
+      <ul id="bookmark-list"></ul>
+    </main>
+    <script src="index.js"></script>
+  </body>
+</html>

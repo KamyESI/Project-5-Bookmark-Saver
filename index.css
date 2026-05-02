@@ -1,0 +1,88 @@
+/* BASIC RESETS */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* GENERAL STYLES */
+body {
+  background-color: rgb(223, 233, 233);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+  font-family: sans-serif;
+}
+
+.main-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+  width: 100%;
+  max-width: 600px;
+  border-radius: 0.5rem;
+  padding: 1rem;
+}
+
+h1 {
+  margin-bottom: 40px;
+  color: rgb(92, 201, 128);
+}
+
+form {
+  width: 100%;
+}
+
+input {
+  width: 100%;
+  margin-bottom: 0.5rem;
+  padding: 0.5rem;
+  border: 1px solid rgb(187, 181, 181);
+  border-radius: 0.25rem;
+}
+
+.submit-btn {
+  background-color: rgb(92, 201, 128);
+  border: none;
+  border-radius: 0.25rem;
+  color: white;
+  font-weight: 600;
+  padding: 0.5rem;
+  width: 100%;
+  margin-bottom: 1rem;
+  cursor: pointer;
+}
+
+#bookmark-list {
+  width: 100%;
+}
+
+/* STYLE ADDED MARKS */
+.bookmark-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgb(243, 239, 239);
+  padding: 0.5rem 1rem;
+  border: 1px solid rgb(184, 181, 181);
+  border-radius: 0.25rem;
+  margin-bottom: 10px;
+}
+
+.bookmark-item h2 {
+  color: rgb(92, 201, 128);
+  font-size: 1rem;
+}
+
+.bookmark-item button {
+  background-color: red;
+  color: white;
+  border: none;
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.25rem;
+  cursor: pointer;
+}
